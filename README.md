@@ -6,7 +6,7 @@
 
 为 Zotero 9 / 10 设计的个人阅读工作区。论文、译文和思考，留在同一个地方。
 
-[官网与体验](https://20033003.xyz/ellipse-study/) · [下载预览版](https://github.com/ShAn3003/ellipse-study-releases/releases/latest) · [安装说明](docs/INSTALL.md) · [反馈问题](https://github.com/ShAn3003/ellipse-study-releases/issues/new/choose)
+[官网与体验](https://20033003.xyz/ellipse-study/) · [下载预览版](https://github.com/ShAn3003/ellipse-study-releases/releases/latest) · [安装说明](docs/INSTALL.md) · [连接 Insight](docs/INSIGHT.md) · [反馈问题](https://github.com/ShAn3003/ellipse-study-releases/issues/new/choose)
 
 ![Ellipse Study 暖纸阅读工作区](assets/social-card.png)
 
