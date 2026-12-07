@@ -1,0 +1,19 @@
+{
+  "addons": {
+    "ellipse-study@ellipse.local": {
+      "updates": [
+        {
+          "version": "0.12.29",
+          "update_link": "https://20033003.xyz/ellipse-study/releases/0.12.29/ellipse-study-0.12.29.xpi",
+          "update_hash": "sha256:34b36c06eabb9b50304c4705f86dc2b047779bf6b41b9c4682b1b48b5d6c9fb4",
+          "applications": {
+            "zotero": {
+              "strict_min_version": "9.0",
+              "strict_max_version": "10.0.*"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,14 @@
+name: 使用建议
+description: 描述希望改善的阅读步骤
+title: "[Idea] "
+body:
+  - type: textarea
+    id: workflow
+    attributes:
+      label: 现在的阅读步骤与卡点
+    validations:
+      required: true
+  - type: textarea
+    id: desired
+    attributes:
+      label: 希望怎样改进

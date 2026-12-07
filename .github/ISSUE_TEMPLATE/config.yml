@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 安装与更新说明
+    url: https://github.com/ShAn3003/ellipse-study-releases/blob/main/docs/INSTALL.md
+    about: 首次安装和升级方式
