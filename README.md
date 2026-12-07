@@ -21,8 +21,8 @@
 <p>
   <a href="https://20033003.xyz/ellipse-study/"><strong>官网与体验</strong></a> ·
   <a href="https://github.com/ShAn3003/ellipse-study-releases/releases/latest"><strong>下载插件</strong></a> ·
-  <a href="#quick-start">快速开始</a> ·
-  <a href="#documentation">文档</a> ·
+  <a href="#快速开始">快速开始</a> ·
+  <a href="#文档导航">文档</a> ·
   <a href="https://github.com/ShAn3003/ellipse-study-releases/issues/new/choose">反馈</a>
 </p>
 
@@ -37,11 +37,10 @@
 
 > **0.12.29 预览版已发布。** 统一设置、Insight 和概览等界面的边界与间距，改进窄窗口布局，并支持从本机 Codex 获取和选择可用模型。[查看发行说明 →](https://github.com/ShAn3003/ellipse-study-releases/releases/tag/v0.12.29)
 
-<p align="center"><a href="#features">功能一览</a> · <a href="#reading-flow">阅读演示</a> · <a href="#quick-start">安装与连接</a> · <a href="#updates">更新渠道</a> · <a href="#documentation">文档导航</a> · <a href="#faq">常见问题</a></p>
+<p align="center"><a href="#功能一览">功能一览</a> · <a href="#一次连续的阅读">阅读演示</a> · <a href="#快速开始">安装与连接</a> · <a href="#安装一次继续更新">更新渠道</a> · <a href="#文档导航">文档导航</a> · <a href="#常见问题">常见问题</a></p>
 
 ---
 
-<a id="features"></a>
 ## 功能一览
 
 | | 阅读体验 | 提供什么 |
@@ -55,7 +54,6 @@
 
 标签、主题、阅读记录和默认划词翻译可以独立使用。Insight 需要配置模型服务；阅读时长表示有效停留，不代表完成率或理解程度。
 
-<a id="reading-flow"></a>
 ## 一次连续的阅读
 
 **打开论文 → 选中一句话 → 带着问题继续问。**
@@ -77,7 +75,6 @@
 
 </details>
 
-<a id="quick-start"></a>
 ## 快速开始
 
 ### 1. 安装插件
@@ -98,7 +95,6 @@
 
 打开论文后，通过阅读助手入口或 `Ctrl/Cmd+Shift+L` 打开 Insight。[API、Codex 与 Pi 分步连接指南 →](docs/INSIGHT.md)
 
-<a id="updates"></a>
 ## 安装一次，继续更新
 
 | 渠道 | 用途 |
@@ -110,7 +106,6 @@
 
 官网与 GitHub 提供同一份 XPI。更新沿用插件 ID `ellipse-study@ellipse.local`，安装包附校验文件，旧版文件保留。
 
-<a id="documentation"></a>
 ## 文档导航
 
 | 想了解什么 | 文档 |
@@ -122,7 +117,6 @@
 | 当前版本改了什么 | [0.12.29 发行说明](release-notes/v0.12.29.md) |
 | 反馈问题或提出建议 | [问题反馈与使用建议](https://github.com/ShAn3003/ellipse-study-releases/issues/new/choose) |
 
-<a id="faq"></a>
 ## 常见问题
 
 <details>

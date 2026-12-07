@@ -30,11 +30,10 @@
 
 > **Version 0.12.29 is available as a preview.** It refines spacing and controls across settings and reading panels, improves narrow-window layouts, and includes model discovery and selection for local Codex. [Release notes →](https://github.com/ShAn3003/ellipse-study-releases/releases/tag/v0.12.29)
 
-<p align="center"><a href="#features">Features</a> · <a href="#reading-flow">Reading flow</a> · <a href="#quick-start">Quick start</a> · <a href="#updates">Updates</a> · <a href="#documentation">Documentation</a> · <a href="#faq">FAQ</a></p>
+<p align="center"><a href="#features">Features</a> · <a href="#one-continuous-reading-flow">Reading flow</a> · <a href="#quick-start">Quick start</a> · <a href="#install-once-keep-updating">Updates</a> · <a href="#documentation">Documentation</a> · <a href="#faq">FAQ</a></p>
 
 ---
 
-<a id="features"></a>
 ## Features
 
 | | Reading experience | What it provides |
@@ -48,7 +47,6 @@
 
 Core reading works without a model account. Reading time measures dwell time, rather than completion or understanding. The default translation endpoint requires no user-supplied key and may change or be rate-limited.
 
-<a id="reading-flow"></a>
 ## One continuous reading flow
 
 **Open a paper → select a sentence → continue with a question.**
@@ -70,7 +68,6 @@ Keep papers in the left sidebar, translate beside the selection, and open Insigh
 
 </details>
 
-<a id="quick-start"></a>
 ## Quick start
 
 ### 1. Install the add-on
@@ -91,7 +88,6 @@ The current release is **0.12.29 preview**, with a declared installation range o
 
 Use the reading-assistant entry or `Ctrl/Cmd+Shift+L` to open Insight. The [detailed setup guide](docs/INSIGHT.md) is currently in Chinese.
 
-<a id="updates"></a>
 ## Install once, keep updating
 
 | Channel | Purpose |
@@ -103,7 +99,6 @@ Use the reading-assistant entry or `Ctrl/Cmd+Shift+L` to open Insight. The [deta
 
 The website and GitHub distribute the same XPI. Updates retain add-on ID `ellipse-study@ellipse.local`; earlier versioned downloads remain available.
 
-<a id="documentation"></a>
 ## Documentation
 
 Detailed guides are currently in Chinese.
@@ -117,7 +112,6 @@ Detailed guides are currently in Chinese.
 | Current changes | [0.12.29 release notes](release-notes/v0.12.29.md) |
 | Problems and suggestions | [Feedback](https://github.com/ShAn3003/ellipse-study-releases/issues/new/choose) |
 
-<a id="faq"></a>
 ## FAQ
 
 <details>
