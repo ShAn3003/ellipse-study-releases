@@ -3,9 +3,9 @@
     "ellipse-study@ellipse.local": {
       "updates": [
         {
-          "version": "0.12.37",
-          "update_link": "https://ellipse-study.20033003.xyz/releases/0.12.37/ellipse-study-0.12.37.xpi",
-          "update_hash": "sha256:a64f72af9760c273b7c4fa3376545a8a726c5c58c01f2fa49e8b56ef080dfa1d",
+          "version": "0.12.38",
+          "update_link": "https://ellipse-study.20033003.xyz/releases/0.12.38/ellipse-study-0.12.38.xpi",
+          "update_hash": "sha256:441f682873e6018dd778d0625eb9e6b250b7e1b4781b7bbc5b22aa2720b6936e",
           "applications": {
             "zotero": {
               "strict_min_version": "9.0",
